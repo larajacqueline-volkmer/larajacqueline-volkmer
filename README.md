@@ -6,4 +6,9 @@ Websites, Apps, KI-Kunst und Musik.
 
 **[Portfolio öffnen ↗](https://larajacqueline-volkmer.github.io/)**
 
-Direkt ausprobieren: [MindBridge](https://larajacqueline-volkmer.github.io/mindbridge-website/) · [Memoria](https://larajacqueline-volkmer.github.io/studio-apps/memoria/)
+### Ausgewählte Projekte
+
+- **[MindBridge](https://larajacqueline-volkmer.github.io/mindbridge-website/)** · Responsive Website mit integriertem Audioplayer. [Code](https://github.com/larajacqueline-volkmer/mindbridge-website)
+- **[Memoria](https://larajacqueline-volkmer.github.io/studio-apps/memoria/)** · Lern-App mit Karteikarten, Lernmodus und Fortschrittsanzeige. [Code](https://github.com/larajacqueline-volkmer/memoria-by-ljv)
+- **[StudyTown 3D](https://larajacqueline-volkmer.github.io/studio-apps/studytown3d/)** · Interaktive 3D-Lernwelt mit Modulen, Notizen und Checklisten. [Code](https://github.com/larajacqueline-volkmer/studytown-3d)
+- **[PianoFlow AI](https://larajacqueline-volkmer.github.io/studio-apps/pianoflow/)** · Touch-Piano mit Melodie-Demos und regelbarem Tempo. [Code](https://github.com/larajacqueline-volkmer/pianoflow-ai)
